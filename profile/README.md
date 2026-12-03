@@ -1,13 +1,14 @@
 # Lax Society
 
-**AI engineering and open-source apps, built in public** by [JKL404](https://github.com/JKL404): LLMs, AI agents and robotics, plus TV apps, Mac apps, web & data tools and games.
+**AI engineering and open-source apps, built in public** by [JKL404](https://github.com/JKL404): LLMs, AI agents and robotics, plus TV apps, desktop apps, web & data tools and games.
 
-[🌐 Website](https://laxsociety.github.io) · [▶️ YouTube](https://www.youtube.com/@laxsociety) · [𝕏 @lax_society](https://x.com/lax_society) · [All projects](https://laxsociety.github.io/#projects)
+[🌐 Website](https://laxsociety.github.io) · [▶️ YouTube](https://www.youtube.com/@laxsociety) · [𝕏 @lax_society](https://x.com/lax_society) · [All projects](https://laxsociety.github.io/#projects) · [☕ Support on Ko-fi](https://ko-fi.com/laxsociety)
 
 ## ⭐ New and featured
 
 | Project | What it is | Links |
 |---|---|---|
+| **Perch** 🆕 | A tiny 3D pet that lives on your screen: ten pets, real sounds, two pets that play together | [Website](https://agentskilldeck.github.io/perch/) · [GitHub](https://github.com/AgentSkillDeck/perch) · [Download](https://github.com/AgentSkillDeck/perch/releases) |
 | **mkTV** | A web browser built for the TV remote | [Website](https://mktvhub.github.io) · [GitHub](https://github.com/MKTVHub/mkTV) · [Download](https://github.com/MKTVHub/mkTV/releases/latest/download/mkTV.apk) |
 | **JobCairn** | A desktop job search app that works with your Claude plan | [Website](https://jobcairn.github.io) · [GitHub](https://github.com/JobCairn/jobcairn) · [Download](https://github.com/JobCairn/jobcairn/releases/latest) |
 | **Gymnom** | Food, workouts and AI coaching in one plan | [Website](https://gymnom.com) · [Download](https://apps.apple.com/app/id6806239096) · [Google Play](https://play.google.com/store/apps/details?id=com.gymnom.app) |
@@ -44,7 +45,7 @@ LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](htt
 | [JobCairn](https://github.com/JobCairn) | Local-first job search app built around Claude |
 | [Gymnom](https://gymnom.com) | Food, workouts and AI coaching |
 | [XOtale](https://xotale.com) | Private storybook gift websites |
-| [AgentSkillDeck](https://github.com/AgentSkillDeck) | Plugins and skills for coding agents, Keepwatch |
+| [AgentSkillDeck](https://github.com/AgentSkillDeck) | Plugins and skills for coding agents, Keepwatch, Perch |
 | [visaradar-au](https://github.com/visaradar-au) | Australian skilled-migration data |
 
 ## Watch the builds
