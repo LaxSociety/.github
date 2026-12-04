@@ -4,6 +4,8 @@
 
 [🌐 Website](https://laxsociety.github.io) · [▶️ YouTube](https://www.youtube.com/@laxsociety) · [𝕏 @lax_society](https://x.com/lax_society) · [All projects](https://laxsociety.github.io/#projects) · [☕ Support on Ko-fi](https://ko-fi.com/laxsociety)
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/laxsociety)
+
 ## ⭐ New and featured
 
 | Project | What it is | Links |
