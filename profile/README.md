@@ -27,7 +27,7 @@
 
 ## Coming up
 
-Flyscreen for Android, against scam calls and texts. Also LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](https://www.youtube.com/@laxsociety).
+Flyscreen for Android, against scam calls. Also LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](https://www.youtube.com/@laxsociety).
 
 ## Earlier projects
 
