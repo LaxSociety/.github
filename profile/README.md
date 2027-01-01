@@ -11,7 +11,7 @@
 | Project | What it is | Links |
 |---|---|---|
 | **Flyscreen for Chrome** 🆕 | Stops scam sites and ads in Chrome, and checks every address on your own computer | [GitHub](https://github.com/LaxSociety/flyscreen-browser)<!-- · [Chrome Web Store](STORE_URL) --> |
-| **Perch** 🆕 | A tiny 3D pet that lives on your screen: fifteen pets, real sounds, two pets that play together | [Website](https://agentskilldeck.github.io/perch/) · [GitHub](https://github.com/AgentSkillDeck/perch) · [Download](https://github.com/AgentSkillDeck/perch/releases) |
+| **Perch** 🆕 | A tiny 3D pet that lives on your screen: fifteen pets, real sounds, two pets that play together | [Website](https://agentskilldeck.github.io/perch/) · [GitHub](https://github.com/AgentSkillDeck/perch) · [Download](https://github.com/AgentSkillDeck/perch/releases/latest) |
 | **mkTV** | A web browser built for the TV remote | [Website](https://mktvhub.github.io) · [GitHub](https://github.com/MKTVHub/mkTV) · [Download](https://github.com/MKTVHub/mkTV/releases/latest/download/mkTV.apk) |
 | **JobCairn** | A desktop job search app that works with your Claude plan | [Website](https://jobcairn.github.io) · [GitHub](https://github.com/JobCairn/jobcairn) · [Download](https://github.com/JobCairn/jobcairn/releases/latest) |
 | **Gymnom** | Food, workouts and AI coaching in one plan | [Website](https://gymnom.com) · [Download](https://apps.apple.com/app/id6806239096) · [Google Play](https://play.google.com/store/apps/details?id=com.gymnom.app) |
