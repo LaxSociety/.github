@@ -10,7 +10,8 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **Perch** 🆕 | A tiny 3D pet that lives on your screen: ten pets, real sounds, two pets that play together | [Website](https://agentskilldeck.github.io/perch/) · [GitHub](https://github.com/AgentSkillDeck/perch) · [Download](https://github.com/AgentSkillDeck/perch/releases) |
+| **Flyscreen for Chrome** 🆕 | Stops scam sites and ads in Chrome, and checks every address on your own computer | [GitHub](https://github.com/LaxSociety/flyscreen-browser)<!-- · [Chrome Web Store](STORE_URL) --> |
+| **Perch** 🆕 | A tiny 3D pet that lives on your screen: fifteen pets, real sounds, two pets that play together | [Website](https://agentskilldeck.github.io/perch/) · [GitHub](https://github.com/AgentSkillDeck/perch) · [Download](https://github.com/AgentSkillDeck/perch/releases) |
 | **mkTV** | A web browser built for the TV remote | [Website](https://mktvhub.github.io) · [GitHub](https://github.com/MKTVHub/mkTV) · [Download](https://github.com/MKTVHub/mkTV/releases/latest/download/mkTV.apk) |
 | **JobCairn** | A desktop job search app that works with your Claude plan | [Website](https://jobcairn.github.io) · [GitHub](https://github.com/JobCairn/jobcairn) · [Download](https://github.com/JobCairn/jobcairn/releases/latest) |
 | **Gymnom** | Food, workouts and AI coaching in one plan | [Website](https://gymnom.com) · [Download](https://apps.apple.com/app/id6806239096) · [Google Play](https://play.google.com/store/apps/details?id=com.gymnom.app) |
@@ -20,12 +21,13 @@
 
 ## More
 
+- **Flyscreen lists**: Fresh lists of scam sites and ad servers, checked and signed every day · [GitHub](https://github.com/LaxSociety/flyscreen-lists)
 - **VisaRadar**: Official Australian skilled migration numbers and news in one place · [Website](https://visaradar-au.github.io/visaradar/) · [GitHub](https://github.com/visaradar-au/visaradar)
 - **Ludo Raja**: Real-time multiplayer Ludo for friends on the same WiFi · [Website](https://ludo-raja.onrender.com) · [GitHub](https://github.com/JKL404/Ludo-Raja)
 
 ## Coming up
 
-LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](https://www.youtube.com/@laxsociety).
+Flyscreen for Android, against scam calls and texts. Also LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](https://www.youtube.com/@laxsociety).
 
 ## Earlier projects
 
@@ -49,6 +51,7 @@ LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](htt
 | [XOtale](https://xotale.com) | Private storybook gift websites |
 | [AgentSkillDeck](https://github.com/AgentSkillDeck) | Plugins and skills for coding agents, Keepwatch, Perch |
 | [visaradar-au](https://github.com/visaradar-au) | Australian skilled-migration data |
+| [LaxSociety](https://github.com/LaxSociety) | Flyscreen, the website and the umbrella org |
 
 ## Watch the builds
 
