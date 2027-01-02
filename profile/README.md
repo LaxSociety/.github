@@ -10,7 +10,8 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **Flyscreen for Chrome** 🆕 | Stops scam sites and ads in Chrome, and checks every address on your own computer | [GitHub](https://github.com/LaxSociety/flyscreen-browser)<!-- · [Chrome Web Store](STORE_URL) --> |
+| **Flyscreen for Chrome** 🆕 | Stops scam sites and ads in Chrome, and checks every address on your own computer | [GitHub](https://github.com/LaxSociety/flyscreen-browser) · [3 steps to install](https://github.com/LaxSociety/flyscreen-browser/releases/latest)<!-- · [Chrome Web Store](STORE_URL) --> |
+| **Flyscreen for Android** 🆕 | Stops unwanted calls and warns about scams on Android | [GitHub](https://github.com/LaxSociety/flyscreen) · [Steps to install](https://github.com/LaxSociety/flyscreen/releases/latest) |
 | **Perch** 🆕 | A tiny 3D pet that lives on your screen: fifteen pets, real sounds, two pets that play together | [Website](https://agentskilldeck.github.io/perch/) · [GitHub](https://github.com/AgentSkillDeck/perch) · [Download](https://github.com/AgentSkillDeck/perch/releases/latest) |
 | **mkTV** | A web browser built for the TV remote | [Website](https://mktvhub.github.io) · [GitHub](https://github.com/MKTVHub/mkTV) · [Download](https://github.com/MKTVHub/mkTV/releases/latest/download/mkTV.apk) |
 | **JobCairn** | A desktop job search app that works with your Claude plan | [Website](https://jobcairn.github.io) · [GitHub](https://github.com/JobCairn/jobcairn) · [Download](https://github.com/JobCairn/jobcairn/releases/latest) |
@@ -27,7 +28,7 @@
 
 ## Coming up
 
-Flyscreen for Android, against scam calls. Also LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](https://www.youtube.com/@laxsociety).
+LLM and AI agent builds, and robotics experiments. Follow along on [YouTube](https://www.youtube.com/@laxsociety).
 
 ## Earlier projects
 
